@@ -1,0 +1,5 @@
+Combinação              Com ruído + filtro  Sem ruído + filtro
+Hu + SVM                             99.2%              100.0%
+Hu + Naive Bayes                     99.2%               99.2%
+HOG + SVM                           100.0%               75.0%
+HOG + Naive Bayes                    99.2%               95.8%

@@ -1,0 +1,6 @@
+Versão da base                        SSIM  Acurácia  Precisão  Revocação      F1  Erros
+(a) Original, sem ruído             1.0000    0.9750    0.9753     0.9750  0.9750      3
+(b) Com ruído, sem filtragem        0.3298    0.9833    0.9833     0.9833  0.9833      2
+(c) Ruído + Non-Local Means         0.8326    0.9917    0.9919     0.9917  0.9917      1
+    Ruído + Média 3x3               0.7015    0.9917    0.9919     0.9917  0.9917      1
+    Ruído + Difusão anisotrópica    0.8233    0.9750    0.9755     0.9750  0.9751      3

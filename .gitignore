@@ -1,0 +1,28 @@
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
+
+# Base de dados completa (baixar do Kaggle; o enunciado pede para não enviar)
+shapes/
+archive.zip
+
+# Arquivo de entrega
+TP_PDI_*.zip
+
+# Arquivos auxiliares do LaTeX
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+
+# NÃO ignorados de propósito: resultados/, exemplos/ e modelo_tp_pdi.joblib
